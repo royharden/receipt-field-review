@@ -1,5 +1,7 @@
 # Receipt Field Review
 
+Receipt Field Review helps people review extracted receipt fields locally, correct uncertain values, and export an auditable record. For example, a reviewer can correct a merchant name from a supplied recognized bundle, reopen the batch, and see the saved decision alongside its original evidence. The keyless demo below exercises that workflow with synthetic data.
+
 Receipt Field Review imports local receipt images through an optional installed Tesseract engine or accepts supplied recognized pages, preserves review decisions across unchanged-evidence reruns, and exports private CSV/JSONL with field audit metadata. It uses four reusable foundations, a durable decision journal and canonical offline execution components. A local review viewer can fetch existing normalized receipt pixels and overlay the selected field region. HTTP image jobs, live model methods and native image/browser qualification remain pending.
 
 ## Keyless local demo
